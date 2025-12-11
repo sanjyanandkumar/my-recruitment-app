@@ -1,0 +1,47 @@
+/* src/components/JobSearchForm/JobSearchForm.css */
+.job-search-form {
+  display: flex;
+  flex-wrap: wrap; /* Allows items to wrap to the next line */
+  gap: 15px;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+  justify-content: center; /* Center items horizontally */
+  align-items: center; /* Align items vertically */
+}
+
+.job-search-form input[type="text"],
+.job-search-form input[type="number"],
+.job-search-form select {
+  flex: 1; /* Allow inputs to grow and shrink */
+  min-width: 180px; /* Minimum width before wrapping */
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1em;
+  color: #333;
+}
+
+.job-search-form input:focus,
+.job-search-form select:focus {
+  border-color: #28a745;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(40, 167, 69, 0.2);
+}
+
+.job-search-form button {
+  padding: 10px 25px;
+  background-color: #28a745; /* Green */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.job-search-form button:hover {
+  background-color: #218838; /* Darker green on hover */
+}

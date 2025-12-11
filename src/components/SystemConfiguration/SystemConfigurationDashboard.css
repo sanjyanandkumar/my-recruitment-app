@@ -1,0 +1,148 @@
+/* src/components/SystemConfiguration/SystemConfigurationDashboard.css */
+.system-config-dashboard {
+  padding: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+.system-config-dashboard h1, .system-config-dashboard h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #2c3e50;
+}
+
+.security-note {
+  background-color: #fff3cd;
+  color: #856404;
+  padding: 15px;
+  border: 1px solid #ffeeba;
+  border-radius: 5px;
+  margin-bottom: 30px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.status-message {
+  text-align: center;
+  font-size: 1.2em;
+  color: #34495e;
+}
+
+.status-message.error {
+  color: #c0392b;
+}
+
+.add-config-container {
+    margin-bottom: 40px;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.add-config-container form {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.add-config-container select,
+.add-config-container input {
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    font-size: 1em;
+    flex: 1;
+}
+
+.add-config-container button {
+    padding: 10px 20px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.add-config-container button:hover {
+    background-color: #218838;
+}
+
+.config-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.config-table th, .config-table td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.config-table th {
+  background-color: #34495e;
+  color: white;
+  font-weight: bold;
+}
+
+.config-table tr:hover {
+  background-color: #f5f5f5;
+}
+
+.actions-cell {
+  white-space: nowrap;
+}
+
+.actions-cell button {
+  margin-left: 10px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.edit-btn {
+  background-color: #3498db;
+  color: white;
+}
+.edit-btn:hover {
+  background-color: #2980b9;
+}
+
+.save-btn {
+  background-color: #27ae60;
+  color: white;
+}
+.save-btn:hover {
+  background-color: #229954;
+}
+
+.cancel-btn {
+  background-color: #bdc3c7;
+  color: #333;
+}
+.cancel-btn:hover {
+  background-color: #95a5a6;
+}
+
+.delete-btn {
+  background-color: #e74c3c;
+  color: white;
+}
+.delete-btn:hover {
+  background-color: #c0392b;
+}
+
+.no-data {
+  text-align: center;
+  color: #7f8c8d;
+  font-style: italic;
+}

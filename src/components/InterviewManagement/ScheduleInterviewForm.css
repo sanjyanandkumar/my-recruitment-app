@@ -1,0 +1,61 @@
+/* src/components/InterviewManagement/ScheduleInterviewForm.css */
+.schedule-form-container {
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.schedule-form-container h2 {
+  font-size: 1.8em;
+  margin-bottom: 20px;
+  color: #343a40;
+}
+
+.schedule-form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.schedule-form-container label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 500;
+  color: #495057;
+}
+
+.schedule-form-container input,
+.schedule-form-container select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  font-size: 1em;
+  box-sizing: border-box;
+}
+
+.schedule-form-container button[type="submit"] {
+  background-color: #007bff;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.schedule-form-container button[type="submit"]:hover {
+  background-color: #0056b3;
+}
+
+.error-message {
+  color: #dc3545;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}

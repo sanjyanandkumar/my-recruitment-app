@@ -1,0 +1,79 @@
+/* src/components/InterviewManagement/InterviewDetails.css */
+.interview-details-container {
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.interview-details-placeholder {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  color: #6c757d;
+  font-size: 1.2em;
+}
+
+.details-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #e9ecef;
+  padding-bottom: 15px;
+}
+
+.details-header h2 {
+  margin: 0;
+  font-size: 1.8em;
+  color: #343a40;
+}
+
+.status-badge {
+  padding: 5px 15px;
+  border-radius: 20px;
+  color: white;
+  font-weight: bold;
+}
+
+.status-badge.scheduled {
+  background-color: #007bff;
+}
+
+.status-badge.completed {
+  background-color: #28a745;
+}
+
+.status-badge.canceled {
+  background-color: #dc3545;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  font-size: 1em;
+  color: #495057;
+}
+
+.details-grid p {
+  margin: 0;
+}
+
+.cancel-button {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 25px;
+  transition: background-color 0.3s ease;
+  width: auto;
+  float: right;
+}
+
+.cancel-button:hover {
+  background-color: #c82333;
+}

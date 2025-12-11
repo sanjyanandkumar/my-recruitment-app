@@ -1,0 +1,40 @@
+/* src/pages/JobSearchPage/JobSearchPage.css */
+.job-search-page {
+  padding: 30px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.job-search-page h2 {
+  color: #333;
+  font-size: 2.5em;
+  margin-bottom: 40px;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.05);
+}
+
+.loading-message,
+.error-message,
+.no-results-message {
+  font-size: 1.2em;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 30px;
+}
+
+.loading-message {
+  background-color: #e0f7fa;
+  color: #007bff;
+}
+
+.error-message {
+  background-color: #ffebee;
+  color: #d32f2f;
+  border: 1px solid #ef9a9a;
+}
+
+.no-results-message {
+  background-color: #f0f0f0;
+  color: #666;
+  border: 1px solid #ccc;
+}

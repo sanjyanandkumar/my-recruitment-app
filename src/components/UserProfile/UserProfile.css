@@ -1,0 +1,116 @@
+/* src/components/UserProfile/UserProfile.css */
+.user-profile-container {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  max-width: 800px;
+  width: 90%;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.user-profile-container h2 {
+  font-size: 2em;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.user-profile-container .error-message {
+  color: #dc3545;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.profile-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  text-align: left;
+}
+
+.profile-form label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 500;
+  color: #555;
+}
+
+.profile-form input,
+.profile-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1em;
+  box-sizing: border-box;
+}
+
+.profile-form input[readonly],
+.profile-form textarea[readonly] {
+  background-color: #f0f0f0;
+  cursor: not-allowed;
+}
+
+.profile-form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.salary-inputs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.salary-inputs input {
+  flex: 1;
+}
+
+.profile-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.profile-actions button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.profile-actions button:first-of-type {
+  background-color: #28a745;
+  color: white;
+}
+
+.profile-actions button:first-of-type:hover {
+  background-color: #218838;
+}
+
+.profile-actions .cancel-button {
+  background-color: #6c757d;
+  color: white;
+}
+
+.profile-actions .cancel-button:hover {
+  background-color: #5a6268;
+}
+
+.profile-actions .logout-button {
+  background-color: #dc3545;
+  color: white;
+  margin-left: auto; /* Push logout button to the far right */
+}
+
+.profile-actions .logout-button:hover {
+  background-color: #c82333;
+}

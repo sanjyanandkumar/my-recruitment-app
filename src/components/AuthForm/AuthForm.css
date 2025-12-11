@@ -1,0 +1,78 @@
+/* src/components/AuthForm/AuthForm.css */
+.auth-form-container {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  max-width: 450px;
+  width: 90%;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.auth-form-container h2 {
+  font-size: 2em;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.auth-form-container .error-message {
+  color: #dc3545;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.auth-form-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-form-container label {
+  text-align: left;
+  font-weight: 500;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.auth-form-container input,
+.auth-form-container select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1em;
+  box-sizing: border-box;
+}
+
+.auth-form-container button[type="submit"] {
+  background-color: #28a745;
+  color: white;
+  padding: 15px;
+  font-size: 1.1em;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.auth-form-container button[type="submit"]:hover {
+  background-color: #218838;
+}
+
+.auth-form-container .toggle-view-button {
+  background: none;
+  border: none;
+  color: #007bff;
+  cursor: pointer;
+  margin-top: 20px;
+  font-size: 1em;
+}
+
+.auth-form-container .toggle-view-button:hover {
+  text-decoration: underline;
+}

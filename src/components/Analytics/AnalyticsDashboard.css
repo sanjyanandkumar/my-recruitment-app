@@ -1,0 +1,99 @@
+/* src/components/Analytics/AnalyticsDashboard.css */
+.analytics-dashboard {
+  padding: 40px;
+  background-color: #f0f2f5;
+  min-height: calc(100vh - 60px); /* Adjust based on header height */
+  color: #333;
+}
+
+.analytics-dashboard h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #2c3e50;
+  font-size: 2.5em;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.grid-item {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.grid-item.full-width {
+  grid-column: 1 / -1;
+  height: 400px;
+}
+
+.grid-item h3 {
+  margin-top: 0;
+  font-size: 1.5em;
+  color: #34495e;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+}
+
+.loading-message, .error-message {
+  text-align: center;
+  font-size: 1.2em;
+  margin-top: 50px;
+}
+
+.error-message {
+  color: #e74c3c;
+}
+
+/* Specific component styling */
+.job-performance-table table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.job-performance-table th, .job-performance-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.job-performance-table th {
+  background-color: #f7f9fc;
+  font-weight: 600;
+}
+
+.job-performance-table tr:last-child td {
+  border-bottom: none;
+}
+
+.metric-card {
+  text-align: center;
+}
+
+.metric-card .metric-value {
+  font-size: 3em;
+  font-weight: bold;
+  color: #2980b9;
+  margin: 10px 0;
+}
+
+.metric-card .metric-info {
+  font-size: 0.9em;
+  color: #7f8c8d;
+}
+
+.chart-item {
+  height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
